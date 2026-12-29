@@ -1,6 +1,7 @@
 def main(): 
     marks = get_marks() 
     print(all_grade(marks)) 
+
 def get_marks():
   # Collect names and marks until the user types 'done'.
     marks = {} 
@@ -10,6 +11,7 @@ def get_marks():
             break
         marks[name] = get_mark()
     return marks 
+
 def get_mark(): 
   # Keep asking until the user enters a mark from 0 to 100.
     while True: 
@@ -20,6 +22,7 @@ def get_mark():
             print("Enter a number between 0 and 100")
         except ValueError: 
             print("Enter a number")
+
 def grade(mark):
   # Convert the marks to grades.
     if mark >= 80:
@@ -30,10 +33,12 @@ def grade(mark):
         return "C"
     else:
         return "F"
+
 def all_grade(marks):
   # Return a dictionary of names and grades.
     result = {}
     for name, mark in marks.items(): 
         result[name] = grade(mark) 
     return result
+
 main() 
