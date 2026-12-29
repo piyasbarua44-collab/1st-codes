@@ -1,3 +1,5 @@
+"""A simple command-line expense tracker in Python: add expenses, list them and see the total."""
+
 def main():
     expense = []  # Kept outside the loop so data is not reset
     while True:
